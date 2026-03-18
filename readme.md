@@ -1,3 +1,5 @@
+Website-Version: [https://suppennudel.github.io/radio-ravnica-infosammlung/](https://suppennudel.github.io/radio-ravnica-infosammlung/)
+
 # Regeln
 
 ## Comprehensive Rules
@@ -22,7 +24,7 @@ https://youtu.be/-5xTFTyVY0E?feature=shared
 
 Übersicht auf Deutsch 🇩🇪
 
-![image.png](attachment:057a7c27-5eb1-40fe-a4ba-c2e527024f51:image.png)
+![Layers Übersicht auf Deutsch](assets/layers-uebersicht-de.png)
 
 ## Mana
 
@@ -56,17 +58,17 @@ Zum Beispiel ist ein Standardland Gebirge farblos und hat die Fähigkeit ":magic
 
 ## Turn Structure / Zugstruktur
 
-https://cdn.discordapp.com/attachments/1053998632564695212/1397916097239449710/Turn_Structure_by_April_King.pdf?ex=68dd1c51&is=68dbcad1&hm=84f7bfd5b82b46529329dbc4e30d89efdfb6651432fcce3d88e1caf767b82dbd&
+[Turn Structure PDF](assets/turn-structure.pdf)
 
-![image.png](attachment:c127988d-92a2-4601-a9a0-fc1a52c8a8b2:image.png)
+![Turn Structure Übersicht](assets/turn-structure.png)
 
 ## Formate
 
 (Gemeinschaftsprojekt aus dem Kanal ⁠[🔰new-players](https://discord.com/channels/783441128119730236/783635886796832778))
 
-![image.png](attachment:767743b1-63e2-4426-8191-6d7ce1990962:image.png)
+![Formate Übersicht](assets/formate.png)
 
-https://cdn.discordapp.com/attachments/1053998632564695212/1053999144697606174/Formate.pdf?ex=68dd1232&is=68dbc0b2&hm=f90a5e824d22fb825a705c423d1b93e1f08848011a748861d7b24f09c0fab90d&
+[Formate PDF](assets/formats.pdf)
 
 # Informatives
 
@@ -76,7 +78,7 @@ https://suppennudel.github.io/mtg-wiki-events/
 
 ## Bezeichnungen der Farbkombinationen
 
-https://cdn.discordapp.com/attachments/1053998632564695212/1054089452768739468/MTG_-_Farbkurzel_-kombinationen_und_Gilden.pdf?ex=68dcbd8d&is=68db6c0d&hm=5e88c3c973cfcee28dc9e1be74b19d412eae0640c129f7bfcee743fcb0232145&
+[Farbkombinationen und Gilden PDF](assets/color-combination-names.pdf)
 
 ## Dual-Land Übersicht
 
@@ -100,7 +102,7 @@ https://cdn.discordapp.com/attachments/1053998632564695212/1054089452768739468/M
 
 ### Commander Template
 
-![image.png](attachment:e8cbb192-cd1b-42a6-9c64-68cd434b80ee:image.png)
+![Commander Template](assets/commander-template.png)
 
 ### How-To Spelltable
 
@@ -137,7 +139,7 @@ https://youtu.be/n576lgKvFQ0?si=DJIhx6AEUyNc7WrS
 
 ## Archetypen
 
-![image.png](attachment:cb867446-a7d7-4543-8db4-026441934c54:image.png)
+![Archetypen Übersicht](assets/archetypen.png)
 
 ## Basic-Archetype “The Metagame Clock”
 

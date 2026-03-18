@@ -17,7 +17,6 @@ function createYouTubeIframe(videoId, title) {
   iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?${params.toString()}`;
   iframe.title = title;
   iframe.loading = 'lazy';
-  iframe.allow = 'fullscreen; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
   iframe.referrerPolicy = 'strict-origin-when-cross-origin';
   iframe.allowFullscreen = true;
   iframe.setAttribute('allowfullscreen', '');
