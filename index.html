@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radio Ravnica Infosammlung</title>
+  <meta
+    name="description"
+    content="Regeln, Formate, Tutorials, Strategie und nützliche Links für Magic: The Gathering in einer übersichtlichen Website."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="top">
+      <div class="hero__glow hero__glow--left"></div>
+      <div class="hero__glow hero__glow--right"></div>
+      <nav class="topbar" aria-label="Hauptnavigation">
+        <a class="brand" href="#top">
+          <span class="brand__mark">RR</span>
+          <span class="brand__text">Radio Ravnica Infosammlung</span>
+        </a>
+        <div class="topbar__links">
+          <a href="#regeln">Regeln</a>
+          <a href="#informatives">Informatives</a>
+          <a href="#tutorials">Tutorials</a>
+          <a href="#strategie">Strategie</a>
+          <a href="#deckbau">Deckbau</a>
+          <a href="#links">Links</a>
+        </div>
+      </nav>
+
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow">Magic: The Gathering Ressourcen</p>
+          <h1>Alles Wichtige an einem Ort.</h1>
+          <p class="hero__lede">
+            Regeln, Turnierdokumente, Lernmaterial, Formate, Strategie und praktische Tools
+            in einer Website, die schneller lesbar ist als eine lange Notion-Seite.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#regeln">Mit Regeln starten</a>
+            <a class="button button--ghost" href="#links">Zu den Tools</a>
+          </div>
+        </div>
+
+        <aside class="hero__panel" aria-label="Schnellzugriff">
+          <p class="hero__panel-label">Schnellzugriff</p>
+          <ul class="quick-list">
+            <li><a href="https://magic.wizards.com/en/rules" target="_blank" rel="noreferrer">Comprehensive Rules</a></li>
+            <li><a href="https://media.wizards.com/ContentResources/WPN/MTG_MTR_2025_Apr%2021_EN.pdf" target="_blank" rel="noreferrer">Turnierregeln PDF</a></li>
+            <li><a href="https://mtg.wiki/page/List_of_Magic_slang" target="_blank" rel="noreferrer">Magic Slang</a></li>
+            <li><a href="https://scryfall.com/" target="_blank" rel="noreferrer">Scryfall</a></li>
+            <li><a href="https://spelltable.wizards.com/lobby" target="_blank" rel="noreferrer">SpellTable</a></li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section section--feature">
+        <div class="section__intro">
+          <p class="eyebrow">Inhalt filtern</p>
+          <h2>Direkt zur passenden Kategorie.</h2>
+        </div>
+        <div class="filter-bar" aria-label="Kategorien filtern">
+          <button class="filter-chip is-active" data-filter="all" type="button">Alle</button>
+          <button class="filter-chip" data-filter="regeln" type="button">Regeln</button>
+          <button class="filter-chip" data-filter="informatives" type="button">Informatives</button>
+          <button class="filter-chip" data-filter="tutorials" type="button">Tutorials</button>
+          <button class="filter-chip" data-filter="strategie" type="button">Strategie</button>
+          <button class="filter-chip" data-filter="deckbau" type="button">Deckbau</button>
+          <button class="filter-chip" data-filter="links" type="button">Links</button>
+        </div>
+      </section>
+
+      <section class="section content-section" id="regeln" data-group="regeln">
+        <div class="section__intro">
+          <p class="eyebrow">Regeln</p>
+          <h2>Grundlagen, Referenzen und Spielstruktur.</h2>
+          <p>
+            Die wichtigsten Regeldokumente und Erklärhilfen für Spielablauf, Mana und Layer.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card card--wide">
+            <h3>Comprehensive Rules</h3>
+            <p>Die vollständige Regelsammlung existiert offiziell nur auf Englisch. Die deutsche Seite verlinkt ebenfalls auf das Regelangebot von Wizards.</p>
+            <div class="link-stack">
+              <a href="https://magic.wizards.com/en/rules" target="_blank" rel="noreferrer">English Rules</a>
+              <a href="https://magic.wizards.com/de/rules" target="_blank" rel="noreferrer">Deutsche Rules-Seite</a>
+              <a href="https://academyruins.com/diff/cr/" target="_blank" rel="noreferrer">Änderungen vergleichen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Turnierregeln</h3>
+            <p>Stand: 21. April 2025.</p>
+            <div class="link-stack">
+              <a href="https://media.wizards.com/ContentResources/WPN/MTG_MTR_2025_Apr%2021_EN.pdf" target="_blank" rel="noreferrer">MTR als PDF</a>
+              <a href="https://academyruins.com/diff/mtr" target="_blank" rel="noreferrer">MTR-Änderungen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Layers</h3>
+            <p>Video plus deutschsprachige Übersicht.</p>
+            <div class="video-embed" data-youtube-id="-5xTFTyVY0E" data-video-title="Layers Erklärung" data-video-url="https://youtu.be/-5xTFTyVY0E?feature=shared"></div>
+            <img src="assets/layers-uebersicht-de.png" alt="Layers Übersicht auf Deutsch" class="lightbox-trigger" style="width: 100%; margin-top: 14px; border-radius: 12px; display: block;">
+            <div class="link-stack">
+              <a href="https://youtu.be/-5xTFTyVY0E?feature=shared" target="_blank" rel="noreferrer">Video auf YouTube öffnen</a>
+            </div>
+          </article>
+
+          <article class="card card--wide">
+            <h3>Mana kompakt</h3>
+            <div class="mana-copy">
+              <p>
+                Weiß <img class="mana-inline mana--symbol" data-symbol="{W}" alt="White mana">,
+                Blau <img class="mana-inline mana--symbol" data-symbol="{U}" alt="Blue mana">,
+                Schwarz <img class="mana-inline mana--symbol" data-symbol="{B}" alt="Black mana">,
+                Rot <img class="mana-inline mana--symbol" data-symbol="{R}" alt="Red mana">,
+                Grün <img class="mana-inline mana--symbol" data-symbol="{G}" alt="Green mana"> (farbig)
+              </p>
+              <p>
+                Farblos <img class="mana-inline mana--symbol" data-symbol="{C}" alt="Colorless mana"> (Anmerkung: Farblos ist keine Farbe)
+              </p>
+              <p>
+                <img class="mana-inline mana--symbol" data-symbol="{R/G}" alt="Red green hybrid mana"> Hybrid Mana:
+              </p>
+              <p>
+                kann bezahlt werden "entweder... oder...." (Im Beispiel "entweder rot oder grün")
+              </p>
+              <p>
+                <img class="mana-inline mana--symbol" data-symbol="{3}" alt="Generic mana 3"> Generisches Mana:
+              </p>
+              <p>
+                Kosten in Höhe der angegebenen Zahl, die durch beliebiges Mana (also aus weißem, blauen, schwarzem, roten, grünen oder farblosen Mana) bezahlt werden können<br>
+                ACHTUNG: dies erfordert NICHT exakt farbloses Mana, sondern "Mana einer beliebigen Quelle"
+              </p>
+              <p>
+                <img class="mana-inline mana--symbol" data-symbol="{X}" alt="Variable generic mana"> auch generisches Mana, aber als Variable
+              </p>
+              <p>
+                <img class="mana-inline mana--symbol" data-symbol="{U/P}" alt="Blue phyrexian mana"> Phyrexianisches Mana:
+              </p>
+              <p>
+                Kann entweder bezahlt werden mit 2 Leben oder mit einem Mana der angegebenen Farbe
+              </p>
+              <p>Und weil's hier ganz gut dazu passt:</p>
+              <p>
+                Länder sind farblose Karten, die farbiges Mana erzeugen können (wenn ihre Fähigkeiten es zulassen)<br>
+                Zum Beispiel ist ein Standardland Gebirge farblos und hat die Fähigkeit
+                <img class="mana-inline mana--symbol" data-symbol="{T}" alt="Tap symbol">: Erzeuge
+                <img class="mana-inline mana--symbol" data-symbol="{R}" alt="Red mana">,
+                sprich “Tappe dieses Land als kosten, um ein rotes Mana zu erzeugen”.
+              </p>
+            </div>
+            <div class="link-stack">
+              <a href="https://mtg.wiki/page/Mana" target="_blank" rel="noreferrer">Mana im MTG Wiki</a>
+              <a href="https://mtg.wiki/page/Numbers_and_symbols" target="_blank" rel="noreferrer">Symbole und Zahlen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Turn Structure</h3>
+            <p>Übersicht zur Zugstruktur.</p>
+            <img src="assets/turn-structure.png" alt="Turn Structure Übersicht" class="lightbox-trigger" style="width: 100%; margin-bottom: 14px; border-radius: 12px; display: block;">
+            <div class="link-stack">
+              <a href="assets/turn-structure.pdf" target="_blank" rel="noreferrer">PDF lokal öffnen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Formate</h3>
+            <p>Gemeinschaftsprojekt aus dem New-Players-Kanal inklusive Übersicht.</p>
+            <img src="assets/formate.png" alt="Formate Übersicht" class="lightbox-trigger" style="width: 100%; margin-bottom: 14px; border-radius: 12px; display: block;">
+            <div class="link-stack">
+              <a href="assets/formats.pdf" target="_blank" rel="noreferrer">PDF lokal öffnen</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="informatives" data-group="informatives">
+        <div class="section__intro">
+          <p class="eyebrow">Informatives</p>
+          <h2>Hilfreiche Übersichten und Nachschlagewerke.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card card--wide">
+            <h3>Kommende Events und Veröffentlichungen</h3>
+            <p>Community-gepflegte Übersicht zu bevorstehenden Magic-Terminen.</p>
+            <div class="iframe-embed-wrapper">
+              <iframe
+                src="https://suppennudel.github.io/mtg-wiki-events/"
+                title="MTG Events Übersicht"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <div class="link-stack">
+              <a href="https://suppennudel.github.io/mtg-wiki-events/" target="_blank" rel="noreferrer">Event-Übersicht in neuem Tab öffnen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Bezeichnungen der Farbkombinationen</h3>
+            <p>Abkürzungen, Kombinationen und Gilden als PDF.</p>
+            <div class="link-stack">
+              <a href="assets/color-combination-names.pdf" target="_blank" rel="noreferrer">PDF lokal öffnen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Dual-Land Übersicht</h3>
+            <div class="link-stack">
+              <a href="https://managathering.com/index.html" target="_blank" rel="noreferrer">Dual Lands Guide</a>
+              <a href="https://www.mtglands.com/" target="_blank" rel="noreferrer">MTG Lands</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Magic Slang</h3>
+            <p>Begriffe aus der Umgangssprache des Spiels nachschlagen.</p>
+            <div class="link-stack">
+              <a href="https://mtg.wiki/page/List_of_Magic_slang" target="_blank" rel="noreferrer">Liste öffnen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Wizards Support</h3>
+            <p>Offizieller Support für Magic: The Gathering.</p>
+            <div class="link-stack">
+              <a href="https://magic-support.wizards.com/hc/de" target="_blank" rel="noreferrer">Support-Seite öffnen</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Teilzeithelden</h3>
+            <p>Artikel und Beiträge aus dem Brettspiel- und Kartenspielbereich.</p>
+            <div class="link-stack">
+              <a href="https://www.teilzeithelden.de/category/all/brett_kartenspiele/" target="_blank" rel="noreferrer">Artikel ansehen</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="tutorials" data-group="tutorials">
+        <div class="section__intro">
+          <p class="eyebrow">Tutorials</p>
+          <h2>Spielpraxis, Tools und Suchtricks.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Commander Template</h3>
+            <p>Vorlage und Anleitung für Commander-Decks.</p>
+            <img src="assets/commander-template.png" alt="Commander Template" class="lightbox-trigger" style="width: 100%; margin-top: 14px; border-radius: 12px; display: block;">
+          </article>
+
+          <article class="card">
+            <h3>How-To SpellTable</h3>
+            <div class="video-embed" data-youtube-id="eUnLgwcNz8Y" data-video-title="How-To SpellTable" data-video-url="https://www.youtube.com/watch?v=eUnLgwcNz8Y"></div>
+            <div class="link-stack">
+              <a href="https://www.youtube.com/watch?v=eUnLgwcNz8Y" target="_blank" rel="noreferrer">Video auf YouTube öffnen</a>
+            </div>
+          </article>
+
+          <article class="card card--wide">
+            <h3>Scryfall als Suchmaschine</h3>
+            <div class="two-column-text">
+              <div>
+                <h4>Firefox</h4>
+                <ol>
+                  <li>Scryfall als Lesezeichen anlegen.</li>
+                  <li>Lesezeichen bearbeiten.</li>
+                  <li>Als Adresse <code>https://scryfall.com/search?q=%s</code> eintragen.</li>
+                  <li>Ein Schlüsselwort wie <code>scry</code> vergeben.</li>
+                </ol>
+              </div>
+              <div>
+                <h4>Chrome</h4>
+                <ol>
+                  <li>Scryfall einmal besuchen.</li>
+                  <li><code>chrome://settings/searchEngines</code> öffnen.</li>
+                  <li>Unter inaktive Kürzel Scryfall aktivieren.</li>
+                  <li>Das Kürzel bei Bedarf anpassen.</li>
+                </ol>
+              </div>
+            </div>
+            <p class="usage-note">Verwendung: In die Adressleiste <code>[Kürzel] [Suchanfrage]</code> eingeben, zum Beispiel <code>scry is:commander commander:simic</code>.</p>
+          </article>
+
+          <article class="card">
+            <h3>How-To Deck mischen</h3>
+            <div class="video-embed" data-youtube-id="n576lgKvFQ0" data-video-title="How-To Deck mischen" data-video-url="https://youtu.be/n576lgKvFQ0?si=DJIhx6AEUyNc7WrS"></div>
+            <div class="link-stack">
+              <a href="https://youtu.be/n576lgKvFQ0?si=DJIhx6AEUyNc7WrS" target="_blank" rel="noreferrer">Video auf YouTube öffnen</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="strategie" data-group="strategie">
+        <div class="section__intro">
+          <p class="eyebrow">Strategie</p>
+          <h2>Archetypen und das Meta verstehen.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Archetypen</h3>
+            <p>Übersicht der wichtigsten Magic-Archetypen.</p>
+            <img src="assets/archetypen.png" alt="Archetypen Übersicht" class="lightbox-trigger" style="width: 100%; margin-top: 14px; border-radius: 12px; display: block;">
+          </article>
+
+          <article class="card">
+            <h3>The Metagame Clock</h3>
+            <p>Klassische Einordnung von Archetypen im Verhältnis zueinander.</p>
+            <div class="link-stack">
+              <a href="https://articles.starcitygames.com/articles/the-metagame-clock/" target="_blank" rel="noreferrer">Artikel lesen</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="deckbau" data-group="deckbau">
+        <div class="section__intro">
+          <p class="eyebrow">Deckbau</p>
+          <h2>Manaquellen sinnvoll planen.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card card--wide">
+            <h3>Wie viele Manaquellen?</h3>
+            <p>Fundierte Orientierung für konsistente Mana-Basen und farbige Anforderungen.</p>
+            <div class="link-stack">
+              <a href="https://www.tcgplayer.com/content/article/How-Many-Sources-Do-You-Need-to-Consistently-Cast-Your-Spells-A-2022-Update/dc23a7d2-0a16-4c0b-ad36-586fcca03ad8/" target="_blank" rel="noreferrer">TCGplayer-Artikel</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="links" data-group="links">
+        <div class="section__intro">
+          <p class="eyebrow">Nützliche Links</p>
+          <h2>Tools für Suche, Deckbau, Proxies und Spielpraxis.</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card compact-link-card"><a href="https://mtgprint.net/" target="_blank" rel="noreferrer">mtgprint.net</a><p>PDF mit Proxy-Vorlagen erstellen</p></article>
+          <article class="card compact-link-card"><a href="https://spelltable.wizards.com/lobby" target="_blank" rel="noreferrer">SpellTable</a><p>Online Commander und Webcam-Spiele</p></article>
+          <article class="card compact-link-card"><a href="https://www.mtgtop8.com/" target="_blank" rel="noreferrer">MTGTop8</a><p>Listen und Metagame-Daten</p></article>
+          <article class="card compact-link-card"><a href="https://www.mtggoldfish.com/" target="_blank" rel="noreferrer">MTGGoldfish</a><p>Decks, Preise und Metagames</p></article>
+          <article class="card compact-link-card"><a href="https://www.cardmarket.com/en" target="_blank" rel="noreferrer">Cardmarket</a><p>Marktplatz</p></article>
+          <article class="card compact-link-card"><a href="https://scryfall.com/" target="_blank" rel="noreferrer">Scryfall</a><p>Kartendatenbank und Suche</p></article>
+          <article class="card compact-link-card"><a href="https://www.moxfield.com/" target="_blank" rel="noreferrer">Moxfield</a><p>Deckbuilder</p></article>
+          <article class="card compact-link-card"><a href="https://archidekt.com/" target="_blank" rel="noreferrer">Archidekt</a><p>Deckbuilder</p></article>
+          <article class="card compact-link-card"><a href="https://cockatrice.github.io/" target="_blank" rel="noreferrer">Cockatrice</a><p>Freies digitales Spieltool</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Zusammengestellt aus der bereitgestellten Notion-Seite. Externe Bilder aus Notion wurden als Platzhalter markiert, weil die Dateien im Prompt nicht enthalten waren.</p>
+      <a href="#top">Zurück nach oben</a>
+    </footer>
+    <div id="lightbox" class="lightbox" style="display: none;">
+      <div class="lightbox__overlay"></div>
+      <div class="lightbox__content">
+        <button class="lightbox__close" aria-label="Schließen">✕</button>
+        <img id="lightbox-image" src="" alt="" class="lightbox__image">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
